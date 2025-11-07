@@ -1,0 +1,18 @@
+dotenv: .env
+
+compiler:
+  solc:
+    version: 0.8.24
+    optimizer:
+      enabled: true
+
+wallets:
+  from_key: ${PRIVATE_KEY}
+
+networks:
+  sepolia:
+    host: ${SEPOLIA_RPC_URL}
+
+etherscan:
+  token: ${ETHERSCAN_TOKEN}
+
